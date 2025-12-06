@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Login Page</title>
+
+    <style>
+        /* Global Styling */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Poppins, sans-serif;
+            background: linear-gradient(135deg, #4c6ef5, #15aabf);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Login Card */
+        .login-container {
+            background: white;
+            width: 380px;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        /* Input Fields */
+        .input-field {
+            width: 100%;
+            margin-bottom: 18px;
+        }
+
+        .input-field input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #bbb;
+            font-size: 15px;
+            transition: 0.3s;
+            outline: none;
+        }
+
+        .input-field input:focus {
+            border-color: #4c6ef5;
+            box-shadow: 0 0 8px rgba(76, 110, 245, 0.4);
+        }
+
+        /* Login Button */
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            background: #4c6ef5;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .login-btn:hover {
+            background: #364fc7;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Welcome Text */
+        .welcome-text {
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+            font-size: 16px;
+            color: #222;
+        }
+
+        /* Fade-in Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h2>Login Page</h2>
+
+        <span class="welcome-text">Welcome</span>
+        <span class="welcome-text">Please enter your name</span>
+
+        <div class="input-field">
+            <input type="text" name="username" placeholder="Enter your name">
+        </div>
+
+        <span class="welcome-text">Please enter your ID</span>
+
+        <div class="input-field">
+            <input type="number" name="userid" placeholder="Enter your ID">
+        </div>
+
+        <button class="login-btn">LOGIN</button>
+    </div>
+
+</body>
+</html>
